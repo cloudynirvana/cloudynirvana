@@ -78,7 +78,7 @@ Shorter exploratory write-ups (mostly cancer-modelling thought experiments, all 
 
 ## Experience
 
-- **Founder**, Wakanda Series (Kelechi Wagen Services), Akwa Ibom, Oct 2026 to now. Briefs for the Akwa Ibom State space agency (ASTAL), which agreed to support the programme.
+- **Founder**, Wakanda Series (Kelechi Wagen Services), Akwa Ibom, Oct 2026 to now. Presented the work to the Akwa Ibom State space agency (ASTAL).
 - **NYSC Educator**, Etinan College of Health and Technology. Taught biology, medical laboratory science and PCR.
 - **Research Intern**, Arubah Medical Diagnostic Services. Blood collection, malaria and Widal tests.
 - **Research Intern**, National Biotechnology Development Agency (NABDA), Abuja.
